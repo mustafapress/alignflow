@@ -4,7 +4,7 @@ AlignFlow is a full-stack, Kanban-style project management application built wit
 
 This project features a secure authentication system, a real-time-ready frontend, and a "Guest Mode" for users who want to try the app without signing up.
 
-**Live Demo:** [Link to your deployed site on Vercel]
+**Live Demo:** [Click ME!](https://alignflowpro.vercel.app)
 
 ---
 
@@ -50,7 +50,7 @@ Make sure you have Node.js and npm installed on your machine.
 
 1.  **Clone the repository:**
     ```sh
-    git clone [https://github.com/your-username/alignflow.git](https://github.com/your-username/alignflow.git)
+    git clone https://github.com/mustafapress/alignflow.git
     ```
 2.  **Navigate into the project directory:**
     ```sh
