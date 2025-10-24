@@ -70,7 +70,7 @@ export default function LoginPage() {
           </div>
         </form>
         <p className="text-center text-gray-500 text-sm mt-6">
-          Don't have an account?{' '}<Link href="/signup" className="font-bold text-blue-500 hover:text-blue-800">Sign Up</Link>
+          Don&apos;t have an account?{' '}<Link href="/signup" className="font-bold text-blue-500 hover:text-blue-800">Sign Up</Link>
         </p>
       </div>
     </div>

@@ -113,7 +113,7 @@ export default function Home() {
     const originalBoard = board;
     const cardToDelete = originalBoard.lists.flatMap(l => l.cards).find(c => c._id === cardIdToDelete);
     setBoard(prev => ({ ...prev, lists: prev.lists.map(l => ({ ...l, cards: l.cards.filter(c => c._id !== cardIdToDelete) })) }));
-    toast((t) => (<span>Card "<b>{(cardToDelete?.content || '').substring(0, 20)}...</b>" deleted. <button className="ml-2 bg-blue-500 text-white text-xs py-1 px-2 rounded" onClick={() => { setBoard(originalBoard); toast.dismiss(t.id); }}>Undo</button></span>), { duration: 6000 });
+    toast((t) => (<span>Card "<b>{(cardToDelete?.content || '').substring(0, 20)}...</b>&quot; deleted. <button className="ml-2 bg-blue-500 text-white text-xs py-1 px-2 rounded" onClick={() => { setBoard(originalBoard); toast.dismiss(t.id); }}>Undo</button></span>), { duration: 6000 });
     if (session) {
       try { await fetch(`/api/cards/${cardIdToDelete}`, { method: 'DELETE' }); }
       catch (error) { setBoard(originalBoard); toast.error('Failed to delete card.'); }
@@ -134,7 +134,7 @@ export default function Home() {
     const originalLists = board.lists;
     const listToDelete = originalLists.find(l => l._id === listIdToDelete);
     setBoard(prev => ({ ...prev, lists: prev.lists.filter(l => l._id !== listIdToDelete) }));
-    toast((t) => (<span>List "<b>{listToDelete?.title || ''}</b>" deleted. <button className="ml-4 bg-blue-500 text-white text-xs py-1 px-2 rounded" onClick={() => { setBoard(prev => ({ ...prev, lists: originalLists })); toast.dismiss(t.id); }}>Undo</button></span>), { duration: 6000 });
+    toast((t) => (<span>List "<b>{listToDelete?.title || ''}</b>&quot; deleted. <button className="ml-4 bg-blue-500 text-white text-xs py-1 px-2 rounded" onClick={() => { setBoard(prev => ({ ...prev, lists: originalLists })); toast.dismiss(t.id); }}>Undo</button></span>), { duration: 6000 });
     if (session) {
       try { await fetch(`/api/lists/${listIdToDelete}`, { method: 'DELETE' }); }
       catch (error) { setBoard(prev => ({ ...prev, lists: originalLists })); toast.error('Failed to delete list.'); }
