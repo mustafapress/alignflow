@@ -5,6 +5,7 @@ import AuthProvider from "./context/AuthProvider";
 import { Toaster } from 'react-hot-toast'; // Import the Toaster component
 import Footer from "@/components/Footer";
 import Background from "@/components/Background";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -27,7 +28,9 @@ export default function RootLayout({ children }) {
           />
           <Background />
           <Navbar />
-          <main >{children}</main>
+          <main >{children}
+          <SpeedInsights />
+          </main>
         </AuthProvider>
         <Footer />
       </body>
